@@ -28,6 +28,8 @@ docker compose logs kafka-init      # 마지막에 토픽 5개 목록이 보이�
 - 여러분 서버와 발행 도구는 `localhost:9092`로 붙습니다.
 - 토픽은 위 5개만 씁니다. 자동 생성을 꺼 두었으므로 토픽 이름을 잘못 적으면 새 토픽이 생기지 않고 오류가 납니다.
 - MySQL은 들어 있지 않습니다. 여러분 PC의 것을 씁니다.
+- `kafka-init` 로그에 `topics with a period ('.') or underscore ('_') could collide` 경고가 두 줄 나옵니다. `.DLT` 토픽 이름 때문에 나오는 안내이고 무시해도 됩니다.
+- `kafka-init` 컨테이너는 토픽을 만들고 나면 꺼집니다. 정상입니다.
 
 ### 처음부터 다시
 
