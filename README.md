@@ -144,6 +144,7 @@ python3 tools/make_samples.py --check   # 만들어 둔 파일이 규칙과 같�
 
 ```bash
 cd publisher
-gradle jar        # build/libs/event-publisher.jar
-gradle check      # 시험
+gradle jar          # build/libs/event-publisher.jar (Kafka 클라이언트를 함께 묶어 약 10MB)
+gradle check        # verify 와 publish 의 순서·key·파티션 시험 19개 (Kafka 없이)
+gradle brokerTest   # Kafka 브로커를 PC 안에 띄우고 완성된 jar 로 실제로 보내 보는 시험 5개
 ```
