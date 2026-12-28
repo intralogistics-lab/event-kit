@@ -1,0 +1,28 @@
+plugins {
+    id 'java'
+}
+
+group = 'lab.intralogistics'
+version = '1.0.0'
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 17
+    options.encoding = 'UTF-8'
+}
+
+jar {
+    archiveFileName = 'event-publisher.jar'
+    manifest {
+        attributes 'Main-Class': 'kit.Main'
+    }
+}
+
+// 시험: 기준 서버를 띄워 verify 를 돌리고, 가짜 전송기로 publish 의 순서·key·파티션을 확인한다
+tasks.register('selfTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'kit.KitTest'
+    workingDir = rootProject.projectDir.parentFile
+    jvmArgs '-Dstdout.encoding=UTF-8', '-Dstderr.encoding=UTF-8'
+}
+check.dependsOn selfTest

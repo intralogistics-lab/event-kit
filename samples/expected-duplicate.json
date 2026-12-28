@@ -1,0 +1,176 @@
+{
+  "transportOrders": [
+    {
+      "orderId": "TO-0001",
+      "type": "PICK",
+      "state": "COMPLETED",
+      "version": 5,
+      "robot": "AMR-01",
+      "from": "A-01-05",
+      "to": "ST-01",
+      "loadUnitId": "TOTE-0001",
+      "occurredAt": "2027-04-29T10:00:21.500+09:00"
+    },
+    {
+      "orderId": "TO-0002",
+      "type": "PICK",
+      "state": "COMPLETED",
+      "version": 7,
+      "robot": "AMR-02",
+      "from": "B-05-12",
+      "to": "ST-03",
+      "loadUnitId": "TOTE-0002",
+      "occurredAt": "2027-04-29T10:00:57.500+09:00"
+    },
+    {
+      "orderId": "TO-0003",
+      "type": "CHARGE",
+      "state": "COMPLETED",
+      "version": 5,
+      "robot": "AMR-03",
+      "from": null,
+      "to": "CH-01",
+      "loadUnitId": null,
+      "occurredAt": "2027-04-29T10:00:36.500+09:00"
+    },
+    {
+      "orderId": "TO-0004",
+      "type": "RETURN",
+      "state": "COMPLETED",
+      "version": 5,
+      "robot": "AMR-01",
+      "from": "ST-01",
+      "to": "A-01-05",
+      "loadUnitId": "TOTE-0001",
+      "occurredAt": "2027-04-29T10:00:45.500+09:00"
+    },
+    {
+      "orderId": "TO-0005",
+      "type": "PICK",
+      "state": "COMPLETED",
+      "version": 5,
+      "robot": "AMR-02",
+      "from": "A-03-10",
+      "to": "ST-02",
+      "loadUnitId": "TOTE-0003",
+      "occurredAt": "2027-04-29T10:01:40.600+09:00"
+    },
+    {
+      "orderId": "TO-0006",
+      "type": "PICK",
+      "state": "CANCELLED",
+      "version": 6,
+      "robot": "AMR-03",
+      "from": "C-09-07",
+      "to": "ST-04",
+      "loadUnitId": "TOTE-0004",
+      "occurredAt": "2027-04-29T10:01:25.300+09:00"
+    },
+    {
+      "orderId": "TO-0007",
+      "type": "PICK",
+      "state": "FAILED",
+      "version": 5,
+      "robot": "AMR-01",
+      "from": "A-02-08",
+      "to": "ST-01",
+      "loadUnitId": "TOTE-0005",
+      "occurredAt": "2027-04-29T10:01:30.000+09:00"
+    },
+    {
+      "orderId": "TO-0008",
+      "type": "RETURN",
+      "state": "COMPLETED",
+      "version": 5,
+      "robot": "AMR-02",
+      "from": "ST-03",
+      "to": "B-05-12",
+      "loadUnitId": "TOTE-0002",
+      "occurredAt": "2027-04-29T10:02:24.600+09:00"
+    },
+    {
+      "orderId": "TO-0009",
+      "type": "PICK",
+      "state": "COMPLETED",
+      "version": 5,
+      "robot": "AMR-03",
+      "from": "B-06-03",
+      "to": "ST-03",
+      "loadUnitId": "TOTE-0006",
+      "occurredAt": "2027-04-29T10:02:22.000+09:00"
+    },
+    {
+      "orderId": "TO-0010",
+      "type": "PICK",
+      "state": "UNROUTABLE",
+      "version": 2,
+      "robot": null,
+      "from": "C-10-21",
+      "to": "ST-05",
+      "loadUnitId": "TOTE-0007",
+      "occurredAt": "2027-04-29T10:02:05.300+09:00"
+    },
+    {
+      "orderId": "TO-0011",
+      "type": "CHARGE",
+      "state": "COMPLETED",
+      "version": 5,
+      "robot": "AMR-02",
+      "from": null,
+      "to": "CH-02",
+      "loadUnitId": null,
+      "occurredAt": "2027-04-29T10:02:35.100+09:00"
+    },
+    {
+      "orderId": "TO-0012",
+      "type": "MOVE",
+      "state": "COMPLETED",
+      "version": 5,
+      "robot": "AMR-03",
+      "from": null,
+      "to": "PP-03",
+      "loadUnitId": null,
+      "occurredAt": "2027-04-29T10:02:46.000+09:00"
+    }
+  ],
+  "robots": [
+    {
+      "serialNumber": "AMR-01",
+      "displayState": "UNAVAILABLE",
+      "stateOfCharge": 89,
+      "lastNodeId": "N-0605",
+      "currentOrderId": null,
+      "version": 16,
+      "occurredAt": "2027-04-29T10:01:57.500+09:00"
+    },
+    {
+      "serialNumber": "AMR-02",
+      "displayState": "CHARGING",
+      "stateOfCharge": 83,
+      "lastNodeId": "N-0801",
+      "currentOrderId": null,
+      "version": 25,
+      "occurredAt": "2027-04-29T10:03:05.100+09:00"
+    },
+    {
+      "serialNumber": "AMR-03",
+      "displayState": "IDLE",
+      "stateOfCharge": 39,
+      "lastNodeId": "N-0401",
+      "currentOrderId": null,
+      "version": 19,
+      "occurredAt": "2027-04-29T10:02:46.100+09:00"
+    }
+  ],
+  "stats": {
+    "applied": 120,
+    "stale": 0,
+    "duplicates": 27
+  },
+  "challenge": {
+    "stats": {
+      "duplicates": 25,
+      "conflicts": 2
+    }
+  }
+}
